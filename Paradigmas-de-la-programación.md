@@ -2,12 +2,9 @@
 Un paradigma de programación indica un método de realizar cómputos y la manera en que se deben estructurar y organizar las tareas que debe llevar a cabo un programa.
 Es un estilo de desarrollo de programas. Es decir, un modelo para resolver problemas computacionales. Los lenguajes de programación, necesariamente, se encuadran en uno o varios paradigmas a la vez a partir del tipo de órdenes que permiten implementar, algo que tiene una relación directa con su sintaxis.
 Un paradigma de programación está delimitado en el tiempo en cuanto a aceptación y uso ya que nuevos paradigmas aportan nuevas o mejores soluciones que la sustituyen parcial o totalmente.
-### A lo largo del tiempo han surgido diversos paradigmas de la programacion, y se clasifican en:
-
+###A lo largo del tiempo han surgido diversos paradigmas de la programacion, y se clasifican en:
 
 ***
-
-
 ## **Paradigma imperativo**
 Los programas se componen de un conjunto de sentencias que cambian su estado. Sentencias ejecutadas según un control de flujo explícito, que modifican el estado del programa.Las variables son celdas de memoria que contienen datos (o referencias), pueden ser modificadas, y representan el estado del programa.
 ***
