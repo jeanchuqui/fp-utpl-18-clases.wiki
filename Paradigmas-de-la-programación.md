@@ -23,3 +23,6 @@ Se componen de funciones, es decir, implementaciones de comportamiento que recib
 ## **Orientado a objetos**
 El comportamiento del programa lo realizan objetos. Basicamente hace uso de cada elemento como un objeto y lo hace presto para manipularlo.
 ***
+## Bibliografia:
+* Vaca, C. (2011) _Paradigmas de programacion._ España: Universidad de Valladolid
+* Dimaggio, M. (2013) _¿Qué son los paradigmas de programación?_ Santa Fe: 4Soluciones. http://www.4rsoluciones.com/blog/que-son-los-paradigmas-de-programacion-2/
