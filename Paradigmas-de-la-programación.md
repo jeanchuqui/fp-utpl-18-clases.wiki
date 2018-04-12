@@ -4,7 +4,9 @@ Es un estilo de desarrollo de programas. Es decir, un modelo para resolver probl
 Un paradigma de programación está delimitado en el tiempo en cuanto a aceptación y uso ya que nuevos paradigmas aportan nuevas o mejores soluciones que la sustituyen parcial o totalmente.
 ### A lo largo del tiempo han surgido diversos paradigmas de la programacion, y se clasifican en:
 
+
 ***
+
 
 ## **Paradigma imperativo**
 Los programas se componen de un conjunto de sentencias que cambian su estado. Sentencias ejecutadas según un control de flujo explícito, que modifican el estado del programa.Las variables son celdas de memoria que contienen datos (o referencias), pueden ser modificadas, y representan el estado del programa.
