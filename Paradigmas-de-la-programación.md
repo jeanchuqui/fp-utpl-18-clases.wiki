@@ -1,8 +1,14 @@
+![logo utpl](https://raw.githubusercontent.com/jeanchuqui/fp-utpl-18-clases/master/institucional%20color.jpg.jpg)
 # **Paradigmas de la programacion**
+### Por: Jean Pierre Chuquimarca Flores
+
+***
+
+
 Un paradigma de programación indica un método de realizar cómputos y la manera en que se deben estructurar y organizar las tareas que debe llevar a cabo un programa.
 Es un estilo de desarrollo de programas. Es decir, un modelo para resolver problemas computacionales. Los lenguajes de programación, necesariamente, se encuadran en uno o varios paradigmas a la vez a partir del tipo de órdenes que permiten implementar, algo que tiene una relación directa con su sintaxis.
 Un paradigma de programación está delimitado en el tiempo en cuanto a aceptación y uso ya que nuevos paradigmas aportan nuevas o mejores soluciones que la sustituyen parcial o totalmente.
-###A lo largo del tiempo han surgido diversos paradigmas de la programacion, y se clasifican en:
+### A lo largo del tiempo han surgido diversos paradigmas de la programacion, y se clasifican en:
 
 ***
 ## **Paradigma imperativo**
